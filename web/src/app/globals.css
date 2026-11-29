@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* ───────────── KAI KOO GARDEN · Botanical Editorial ───────────── */
+@theme {
+  /* Palette A — clean white + forest green (photos and the logo carry the colour) */
+  --color-paper: #ffffff; /* page background */
+  --color-paper-2: #f4f6f3; /* soft green-grey surface: inputs, alt sections, footer */
+  --color-ink: #1c2620; /* text + contrast */
+  --color-ink-soft: #3a4640;
+  --color-muted: #5b655f; /* secondary text, AA on white */
+  --color-forest: #2e5a43; /* primary actions */
+  --color-forest-dark: #234634;
+  --color-persimmon: #e8603c; /* small accents only: stars, active marks, dots */
+  --color-persimmon-ink: #b4461f; /* persimmon as text on white (AA) */
+  --color-lime: #dfe8a6; /* soft highlight */
+  --color-moss: #8fa58a;
+  --color-clay: #e9ede6; /* image placeholders */
+
+  --font-sans: var(--font-manrope), var(--font-anuphan), system-ui, sans-serif;
+  --font-thai: var(--font-anuphan), system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01", "tnum" 0;
+}
+:lang(th) body {
+  line-height: 1.7;
+}
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+}
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+@layer components {
+  /* small-caps label used across the editorial system */
+  .eyebrow {
+    font-family: var(--font-manrope), var(--font-anuphan), sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  /* editorial serif display */
+  .display {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    line-height: 0.95;
+  }
+  /* Thai display */
+  .display-th {
+    font-family: var(--font-thai);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+  }
+  /* lime highlighter stroke behind a word */
+  .marker {
+    background-image: linear-gradient(transparent 62%, var(--color-lime) 62%, var(--color-lime) 92%, transparent 92%);
+    padding: 0 0.08em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.5s var(--ease-organic);
+  }
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e7e0d0 0%, #f1ece1 50%, #e7e0d0 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* English pages: Thai display headings switch to the editorial serif */
+:lang(en) .display-th {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+}

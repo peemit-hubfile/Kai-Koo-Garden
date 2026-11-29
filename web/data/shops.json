@@ -1,0 +1,349 @@
+[
+  {
+    "id": "cafe-amazon-kaikoo",
+    "slug": "cafe-amazon-kaikoo",
+    "name": {
+      "th": "Café Amazon ตลาดต้นไม้ไก่คู่",
+      "en": "Café Amazon at Kai Koo"
+    },
+    "categories": [],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "คาเฟ่",
+      "en": "Café"
+    },
+    "google": {
+      "rating": 4.2,
+      "reviews": 39,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 06:30 น.",
+      "en": "Opens 6:30 AM"
+    }
+  },
+  {
+    "id": "kai-kaew-kk-garden-stones",
+    "slug": "kai-kaew-kk-garden-stones",
+    "name": {
+      "th": "หินจัดสวน ร้านไก่แก้ว KK",
+      "en": "Kai Kaew KK Garden Stones"
+    },
+    "categories": [
+      "accessories",
+      "landscape"
+    ],
+    "contact": {
+      "phone": "083 149 3069"
+    },
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "หินจัดสวน",
+      "en": "Garden stones"
+    },
+    "google": {
+      "rating": 4.4,
+      "reviews": 5,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 05:00 น.",
+      "en": "Opens 5 AM"
+    }
+  },
+  {
+    "id": "suan-chutima",
+    "slug": "suan-chutima",
+    "name": {
+      "th": "สวนชุติมา",
+      "en": "Suan Chutima"
+    },
+    "categories": [
+      "ornamental"
+    ],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "สวนต้นไม้",
+      "en": "Plant nursery"
+    },
+    "google": {
+      "rating": 4.5,
+      "reviews": 2,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 07:00 น.",
+      "en": "Opens 7 AM"
+    }
+  },
+  {
+    "id": "benjawan",
+    "slug": "benjawan",
+    "name": {
+      "th": "ร้านเบญจวรรณ ตลาดต้นไม้ไก่คู่คลอง14",
+      "en": "Benjawan Shop"
+    },
+    "categories": [
+      "flowering"
+    ],
+    "contact": {
+      "phone": "092 935 1656"
+    },
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ร้านดอกไม้",
+      "en": "Florist"
+    },
+    "google": {
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 24 ชม. (ตาม Google)",
+      "en": "Listed as open 24h"
+    }
+  },
+  {
+    "id": "baan-bai-fern",
+    "slug": "baan-bai-fern",
+    "name": {
+      "th": "บ้านใบเฟิร์น จำหน่ายกระถางต้นไม้",
+      "en": "Baan Bai Fern Pots"
+    },
+    "categories": [
+      "accessories"
+    ],
+    "contact": {
+      "phone": "096 942 2662"
+    },
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "กระถางต้นไม้",
+      "en": "Plant pots"
+    },
+    "google": {
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 08:00 น.",
+      "en": "Opens 8 AM"
+    }
+  },
+  {
+    "id": "kaikoo-market-food",
+    "slug": "kaikoo-market-food",
+    "name": {
+      "th": "อาหารตลาดต้นไม้ไก่คู่",
+      "en": "Kai Koo Market Food"
+    },
+    "categories": [],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ร้านอาหาร",
+      "en": "Restaurant"
+    },
+    "google": {
+      "rating": 4.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "suan-tuk-mai-ngam",
+    "slug": "suan-tuk-mai-ngam",
+    "name": {
+      "th": "สวนตุ๊กไม้งาม",
+      "en": "Suan Tuk Mai Ngam"
+    },
+    "categories": [
+      "large-trees",
+      "landscape"
+    ],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ไม้ใหญ่ / จัดสวน",
+      "en": "Trees & landscaping"
+    },
+    "google": {
+      "rating": 4.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 07:00 น.",
+      "en": "Opens 7 AM"
+    }
+  },
+  {
+    "id": "wasana-parauy",
+    "slug": "wasana-parauy",
+    "name": {
+      "th": "ร้านวาสนาพารวย",
+      "en": "Wasana Parauy"
+    },
+    "categories": [
+      "large-trees",
+      "landscape"
+    ],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ไม้ใหญ่ / จัดสวน",
+      "en": "Trees & landscaping"
+    },
+    "google": {
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 08:00 น.",
+      "en": "Opens 8 AM"
+    }
+  },
+  {
+    "id": "suan-pa-jit",
+    "slug": "suan-pa-jit",
+    "name": {
+      "th": "สวนป้าจิตร์",
+      "en": "Suan Pa Jit"
+    },
+    "categories": [
+      "ornamental",
+      "small-plants"
+    ],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "สวนขายส่งต้นไม้",
+      "en": "Wholesale nursery"
+    },
+    "google": {
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "sumet",
+    "slug": "sumet",
+    "name": {
+      "th": "ร้านสุเมธ",
+      "en": "Sumet Shop"
+    },
+    "categories": [],
+    "contact": {
+      "phone": "061 730 7353"
+    },
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ร้านค้า",
+      "en": "Shop"
+    },
+    "google": {
+      "rating": 5.0,
+      "reviews": 1,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    },
+    "hours": {
+      "th": "เปิด 08:00 น.",
+      "en": "Opens 8 AM"
+    }
+  },
+  {
+    "id": "ing-phu",
+    "slug": "ing-phu",
+    "name": {
+      "th": "ร้านต้นไม้อิงภู ตลาดต้นไม้ไก่คู่คลอง14",
+      "en": "Ing Phu Plant Shop"
+    },
+    "categories": [
+      "large-trees",
+      "landscape"
+    ],
+    "contact": {},
+    "kind": "tenant",
+    "verified": false,
+    "typeLabel": {
+      "th": "ไม้ใหญ่ / จัดสวน",
+      "en": "Trees & landscaping"
+    },
+    "google": {
+      "rating": null,
+      "reviews": 0,
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk"
+    },
+    "ref": {
+      "source": "google-maps:directory",
+      "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+      "checkedAt": "2026-11-29"
+    }
+  }
+]

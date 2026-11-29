@@ -1,0 +1,19 @@
+{
+  "_note": "Places tagged inside Kai Koo Plant Market on Google Maps (directory of the listing), collected 2026-11-29. NOT published: each shop must confirm its name, stall location and which contact may be shown before it is moved into shops.json.",
+  "source": "google-maps:directory",
+  "url": "https://www.google.com/maps/place/Kai+Koo+Plant+Market/@14.0861813,100.9094339,17z/data=!4m6!3m5!1s0x311d9f9e16a3bcd9:0xc67939371db0d8f9!8m2!3d14.0861813!4d100.9094339!16s%2Fg%2F11kcx6h_hk",
+  "checkedAt": "2026-11-29",
+  "candidates": [
+    { "name": "Café Amazon ตลาดต้นไม้ไก่คู่", "type": "Cafe", "rating": 4.2, "reviews": 39, "hours": "opens 06:30", "phone": null },
+    { "name": "หินจัดสวน ร้านไก่แก้ว KK", "type": "Store (garden stones)", "rating": 4.4, "reviews": 5, "hours": "opens 05:00", "phone": "083 149 3069" },
+    { "name": "สวนชุติมา", "type": "Garden", "rating": 4.5, "reviews": 2, "hours": "opens 07:00", "phone": null },
+    { "name": "ร้านเบญจวรรณ ตลาดต้นไม้ไก่คู่คลอง14", "type": "Florist", "rating": 5.0, "reviews": 1, "hours": "listed as 24 hours", "phone": "092 935 1656" },
+    { "name": "บ้านใบเฟิร์น จำหน่ายกระถางต้นไม้", "type": "Pottery store", "rating": 5.0, "reviews": 1, "hours": "opens 08:00", "phone": "096 942 2662" },
+    { "name": "อาหารตลาดต้นไม้ไก่คู่", "type": "Restaurant", "rating": 4.0, "reviews": 1, "hours": null, "phone": null },
+    { "name": "สวนตุ๊กไม้งาม", "type": "Tree service", "rating": 4.0, "reviews": 1, "hours": "opens 07:00", "phone": null },
+    { "name": "ร้านวาสนาพารวย", "type": "Tree service", "rating": 5.0, "reviews": 1, "hours": "opens 08:00", "phone": null },
+    { "name": "สวนป้าจิตร์", "type": "Wholesale plant nursery", "rating": 5.0, "reviews": 1, "hours": null, "phone": null },
+    { "name": "ร้านสุเมธ", "type": "Store", "rating": 5.0, "reviews": 1, "hours": "opens 08:00", "phone": "061 730 7353" },
+    { "name": "ร้านต้นไม้อิงภู ตลาดต้นไม้ไก่คู่คลอง14", "type": "Tree service", "rating": null, "reviews": 0, "hours": null, "phone": null }
+  ]
+}
