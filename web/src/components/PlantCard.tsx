@@ -85,9 +85,10 @@ export function PlantCard({ plant, lang, shopName, index = 0 }: { plant: Plant; 
           <PlantArt seed={index} label={d.common.noPhoto} className="h-full w-full" />
         )}
 
-        <span className="absolute top-2.5 left-2.5 flex flex-wrap gap-1.5">
-          <span className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${AVAIL[plant.availability]}`}>{d.availability[plant.availability]}</span>
-          {plant.demo && <span className="rounded-full bg-ink/75 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md">{d.common.demo}</span>}
+        {/* right-14 keeps the badges clear of the save (heart) button */}
+        <span className="absolute top-2.5 right-14 left-2.5 flex flex-wrap items-start gap-1.5">
+          <span className={`rounded-full px-2.5 py-1 text-[11px] font-semibold whitespace-nowrap ${AVAIL[plant.availability]}`}>{d.availability[plant.availability]}</span>
+          {plant.demo && <span className="rounded-full bg-ink/75 px-2.5 py-1 text-[11px] font-medium whitespace-nowrap text-white backdrop-blur-md">{d.common.demo}</span>}
         </span>
 
         {img && !img.isActualPlant && (
