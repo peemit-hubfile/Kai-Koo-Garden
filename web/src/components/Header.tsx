@@ -113,7 +113,7 @@ export function Header({ lang }: { lang: Locale }) {
                     onMouseEnter={() => setMega(hasMega)}
                     onFocus={() => setMega(hasMega)}
                     onClick={() => setMega(false)}
-                    className={`relative isolate flex h-10 items-center gap-1 rounded-full px-4 text-[15px] font-medium transition-colors duration-300 ${
+                    className={`relative isolate flex h-10 items-center gap-1 rounded-full px-3 text-[14px] font-medium whitespace-nowrap transition-colors duration-300 xl:px-4 xl:text-[15px] ${
                       active ? "text-paper" : "text-ink/70 hover:bg-ink/[0.06] hover:text-ink"
                     }`}
                   >

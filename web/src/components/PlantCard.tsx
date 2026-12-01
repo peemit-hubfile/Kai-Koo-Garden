@@ -72,7 +72,7 @@ export function PlantCard({ plant, lang, shopName, index = 0 }: { plant: Plant; 
       <Link href={href} className="absolute inset-0 z-0 rounded-2xl" aria-label={t(plant.name, lang)} />
 
       <div className="pointer-events-none relative">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-clay">
+      <div className="relative aspect-square overflow-hidden rounded-xl bg-clay">
         {img ? (
           <Image
             src={img.src.includes("unsplash") ? `${img.src}?auto=format&fit=crop&w=900&q=75` : img.src}
@@ -162,7 +162,7 @@ export function PlantCard({ plant, lang, shopName, index = 0 }: { plant: Plant; 
 export function PlantCardSkeleton() {
   return (
     <div className="rounded-2xl bg-white p-2.5 ring-1 ring-ink/8">
-      <div className="skeleton aspect-[4/5] rounded-xl" />
+      <div className="skeleton aspect-square rounded-xl" />
       <div className="skeleton mt-4 h-4 w-3/4 rounded" />
       <div className="skeleton mt-2 h-3 w-1/2 rounded" />
     </div>

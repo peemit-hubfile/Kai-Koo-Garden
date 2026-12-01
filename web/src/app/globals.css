@@ -16,14 +16,22 @@
   --color-moss: #8fa58a;
   --color-clay: #e9ede6; /* image placeholders */
 
-  --font-sans: var(--font-manrope), var(--font-anuphan), system-ui, sans-serif;
+  /* one family for Thai + English body; Bricolage Grotesque for English display */
+  --font-sans: var(--font-anuphan), system-ui, sans-serif;
   --font-thai: var(--font-anuphan), system-ui, sans-serif;
-  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-display: var(--font-bricolage), var(--font-anuphan), system-ui, sans-serif;
+  /* secondary voice: scientific names, captions (italic) */
+  --font-serif: var(--font-anuphan), system-ui, sans-serif;
   --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html {
   scroll-behavior: smooth;
+}
+/* entrance animations (scale/translate) must never create a horizontal scrollbar */
+html,
+body {
+  overflow-x: clip;
 }
 body {
   background: var(--color-paper);
@@ -48,17 +56,17 @@ body {
 @layer components {
   /* small-caps label used across the editorial system */
   .eyebrow {
-    font-family: var(--font-manrope), var(--font-anuphan), sans-serif;
+    font-family: var(--font-anuphan), sans-serif;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.2em;
     text-transform: uppercase;
   }
-  /* editorial serif display */
+  /* English display (Bricolage Grotesque) */
   .display {
-    font-family: var(--font-serif);
-    font-weight: 500;
-    letter-spacing: -0.015em;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.03em;
     line-height: 0.95;
   }
   /* Thai display */
@@ -119,10 +127,11 @@ body {
   }
 }
 
-/* English pages: Thai display headings switch to the editorial serif */
+/* English pages: display headings switch to Bricolage Grotesque */
 :lang(en) .display-th {
-  font-family: var(--font-serif);
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.03em;
   line-height: 1.02;
 }
+
