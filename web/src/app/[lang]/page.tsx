@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { ArrowUpRight, MessageCircle, Store } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { getDict, isLocale } from "@/i18n/dict";
 import { CATEGORIES, MARKET } from "@/data/market";
 import { getPlants, getShops } from "@/lib/db";
@@ -12,9 +12,8 @@ import { StorySection } from "@/components/StorySection";
 import { AIShowcase } from "@/components/AIShowcase";
 import { VisitSection } from "@/components/VisitSection";
 import { InspirationSection } from "@/components/InspirationSection";
-import { Stagger, StaggerItem } from "@/components/Reveal";
-import { ShopCard } from "@/components/ShopCard";
-import { Button, Container, EmptyState, MarketContact, SectionHead, TextLink } from "@/components/ui";
+import { ShopShowcase } from "@/components/ShopShowcase";
+import { Button, Container, EmptyState, MarketContact, SectionHead } from "@/components/ui";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -76,54 +75,21 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       {/* ── Shops directory ── */}
       <section className="mt-24 bg-paper-2 py-20 sm:mt-32 sm:py-28">
         <Container>
-          <div className="mb-8 flex flex-wrap items-end justify-between gap-4 sm:mb-10">
-            <div className="max-w-2xl">
-              <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-forest">
-                <span className="h-1.5 w-1.5 rounded-full bg-persimmon" />
-                {d.shops.eyebrow} · {shops.filter((x) => !x.demo).length}
-              </p>
-              <h2 className="display-th text-[34px] text-ink sm:text-5xl">{d.home.shopsTitle}</h2>
-              <p className="mt-3 text-muted">{d.shops.sub2}</p>
-            </div>
-            {shops.length > 0 && <TextLink href={`/${lang}/shops`}>{d.common.viewAll}</TextLink>}
-          </div>
           {shops.length === 0 ? (
-            <EmptyState title={d.home.shopsEmptyTitle} body={d.home.shopsEmptyBody}>
-              <Button href={MARKET.lineUrl} external variant="ghost">
-                <MessageCircle size={18} /> {d.shops.register}
-              </Button>
-            </EmptyState>
+            <>
+              <h2 className="display-th mb-8 text-[34px] text-ink sm:text-5xl">{d.home.shopsTitle}</h2>
+              <EmptyState title={d.home.shopsEmptyTitle} body={d.home.shopsEmptyBody}>
+                <Button href={MARKET.lineUrl} external variant="ghost">
+                  <MessageCircle size={18} /> {d.shops.register}
+                </Button>
+              </EmptyState>
+            </>
           ) : (
-            <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {[...shops]
-                .sort((x, y) => Number(!!x.demo) - Number(!!y.demo) || (y.google?.reviews ?? 0) - (x.google?.reviews ?? 0))
-                .slice(0, 7)
-                .map((s) => (
-                  <StaggerItem key={s.id} className="h-full">
-                    <ShopCard shop={s} lang={lang} products={plants.filter((p) => p.shopId === s.id).length} />
-                  </StaggerItem>
-                ))}
-              <StaggerItem className="h-full">
-                <a
-                  href={MARKET.lineUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex h-full min-h-[240px] flex-col justify-between rounded-2xl bg-forest p-6 text-white transition-colors hover:bg-forest-dark"
-                >
-                  <span className="grid h-14 w-14 place-items-center rounded-2xl bg-white/12 transition-transform duration-500 group-hover:rotate-12">
-                    <Store size={24} strokeWidth={1.6} />
-                  </span>
-                  <span>
-                    <span className="display-th block text-2xl">{d.shops.joinTitle}</span>
-                    <span className="mt-2 block text-[14px] text-white/75">{d.shops.joinBody}</span>
-                    <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-forest">
-                      <MessageCircle size={15} /> {d.shops.register}
-                      <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:rotate-45" />
-                    </span>
-                  </span>
-                </a>
-              </StaggerItem>
-            </Stagger>
+            <ShopShowcase
+              lang={lang}
+              shops={[...shops].sort((x, y) => Number(!!x.demo) - Number(!!y.demo) || (y.google?.reviews ?? 0) - (x.google?.reviews ?? 0))}
+              products={Object.fromEntries(shops.map((s) => [s.id, plants.filter((p) => p.shopId === s.id).length]))}
+            />
           )}
         </Container>
       </section>
