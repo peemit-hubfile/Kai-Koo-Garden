@@ -29,11 +29,11 @@ export function MarketEdit({ lang, plants, shops, categories }: { lang: Locale; 
   const shopName = (id: string) => t(shops.find((s) => s.id === id)?.name, lang);
 
   return (
-    <section className="pt-24 sm:pt-32">
+    <section className="mt-24 bg-paper-2 py-20 sm:mt-32 sm:py-28">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-10">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-paper-2 px-3 py-1 text-[12px] font-semibold text-forest">
+            <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-forest">
               <span className="h-1.5 w-1.5 rounded-full bg-persimmon" />
               {d.home.editEyebrow}
             </p>
@@ -44,7 +44,7 @@ export function MarketEdit({ lang, plants, shops, categories }: { lang: Locale; 
 
         {/* animated tabs */}
         <div role="tablist" aria-label={d.explore.category} className="no-scrollbar -mx-5 mb-8 flex gap-1 overflow-x-auto px-5 sm:mx-0 sm:px-0">
-          <div className="flex gap-1 rounded-full bg-paper-2 p-1">
+          <div className="flex gap-1 rounded-full bg-white p-1 shadow-[0_1px_2px_rgba(28,38,32,0.06)]">
             {tabs.map((x) => {
               const on = tab === x.id;
               return (
@@ -57,7 +57,7 @@ export function MarketEdit({ lang, plants, shops, categories }: { lang: Locale; 
                 >
                   {on && <motion.span layoutId="edit-tab" className="absolute inset-0 -z-10 rounded-full bg-forest" transition={{ type: "spring", damping: 30, stiffness: 380 }} />}
                   {x.label}
-                  <span className={`rounded-full px-1.5 text-[11px] tabular-nums ${on ? "bg-white/20" : "bg-white text-muted"}`}>{x.n}</span>
+                  <span className={`rounded-full px-1.5 text-[11px] tabular-nums ${on ? "bg-white/20" : "bg-paper-2 text-muted"}`}>{x.n}</span>
                 </button>
               );
             })}

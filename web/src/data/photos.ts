@@ -7,6 +7,7 @@ const u = (id: string) => `https://images.unsplash.com/photo-${id}`;
 
 export const PHOTOS = {
   heroMain: u("1714691160168-345fae81b682"), // variegated monstera
+  heroGarden: u("1532188978303-4bfaccc429d2"), // landscaped garden with shaped pines and a pond (Unsplash A57akxc-4BQ)
   heroSecond: u("1641412722397-3be359096577"), // sculpted bonsai
   nursery: u("1525033842647-a956848705f0"), // greenhouse market
   nursery2: u("1598902468171-0f50e32a7bf2"),

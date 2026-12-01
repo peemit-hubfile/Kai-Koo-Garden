@@ -50,12 +50,12 @@ const th = {
   hero: {
     line1: "ต้นไม้ที่ใช่",
     line2: "เริ่มที่ไก่คู่",
-    support: "Find Your Perfect Plant.",
-    body: "รวมต้นไม้หลากหลายสายพันธุ์และร้านค้าคุณภาพในตลาดไก่คู่ คลอง 14",
+    support: "จากต้นที่ชอบ สู่ต้นที่ใช่สำหรับสวนของคุณ",
+    body: "เพราะต้นไม้แต่ละต้นมีรูปทรงและเสน่ห์ที่แตกต่างกัน การได้มาเดินดูต้นจริงจึงช่วยให้เลือกต้นไม้ที่ถูกใจและเหมาะกับพื้นที่บ้านได้ง่ายขึ้น",
     placeholder: "ค้นหาชื่อต้นไม้ ร้านค้า หรือประเภทต้นไม้",
     primary: "ค้นหาต้นไม้",
     secondary: "สำรวจตลาด",
-    imageAlt: "ใบมอนสเตอร่าด่าง",
+    imageAlt: "สวนจัดแต่งด้วยไม้ฟอร์มและสระน้ำ",
     trust: [
       ["clock", "07–18", "น.", "เปิดทุกวัน", "ตามข้อมูล Google Maps"],
       ["star", "4.5", "/ 5", "742 รีวิวบน Google", "Google Maps"],
@@ -324,12 +324,12 @@ const en: Dict = {
   hero: {
     line1: "Find your",
     line2: "perfect plant.",
-    support: "ต้นไม้ที่ใช่ เริ่มที่ไก่คู่",
-    body: "Plants of every kind and trusted growers at Kai Koo market, Khlong 14.",
+    support: "From the plant you love to the right one for your garden",
+    body: "Every tree has its own shape and charm. Walking the market to see the real plant makes it easier to pick one you love that suits your space.",
     placeholder: "Search plants, shops or plant types",
     primary: "Find plants",
     secondary: "Explore the market",
-    imageAlt: "Variegated monstera leaf",
+    imageAlt: "Landscaped garden with shaped trees and a pond",
     trust: [
       ["clock", "7–6", "AM–PM", "Open every day", "per Google Maps"],
       ["star", "4.5", "/ 5", "742 Google reviews", "Google Maps"],
