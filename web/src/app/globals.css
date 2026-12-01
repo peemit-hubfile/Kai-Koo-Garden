@@ -52,6 +52,10 @@ body {
   outline: 2px solid var(--color-ink);
   outline-offset: 3px;
 }
+/* controls that draw their own focus ring (e.g. pill search fields) */
+.own-focus-ring :focus-visible {
+  outline: none;
+}
 
 @layer components {
   /* small-caps label used across the editorial system */

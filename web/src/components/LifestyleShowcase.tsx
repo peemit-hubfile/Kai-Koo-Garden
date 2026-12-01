@@ -93,36 +93,44 @@ export function LifestyleShowcase({ lang, plants }: { lang: Locale; plants: Plan
           })}
         </div>
 
-        {/* Mobile / tablet: swipeable cards */}
-        <div className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 sm:-mx-8 sm:px-8 lg:hidden">
+        {/* Mobile / tablet: compact grid — all four visible at once, no side-scroll */}
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4 lg:hidden">
           {L.items.map(([id, label, note], i) => {
             const m = META[id as Id];
             const Icon = m.icon;
             const count = plants.filter(m.match).length;
             return (
-              <Link key={id} href={`/${lang}/plants?${m.q}`} className="relative aspect-[3/4] w-[78vw] shrink-0 snap-start overflow-hidden rounded-2xl bg-clay sm:w-[44vw]">
-                <Photo cover src={m.img} alt={label} sizes="80vw" />
-                <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-ink/0" />
-                <span className="absolute top-4 right-4 left-4 flex items-center justify-between text-white">
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-white/15 ring-1 ring-white/30 backdrop-blur-md">
-                    <Icon size={18} strokeWidth={1.7} />
+              <Link
+                key={id}
+                href={`/${lang}/plants?${m.q}`}
+                className="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-clay sm:aspect-[3/4]"
+              >
+                <Photo cover src={m.img} alt={label} sizes="(max-width:768px) 50vw, 25vw" />
+                <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-ink/0" />
+                <span className="absolute top-3 right-3 left-3 flex items-center justify-between text-white sm:top-4 sm:right-4 sm:left-4">
+                  <span className="grid h-8 w-8 place-items-center rounded-full bg-white/15 ring-1 ring-white/30 backdrop-blur-md sm:h-10 sm:w-10">
+                    <Icon size={16} strokeWidth={1.7} />
                   </span>
-                  <span className="text-[12px] font-semibold text-white/80">0{i + 1}</span>
+                  <span className="text-[11px] font-semibold tabular-nums text-white/75">0{i + 1}</span>
                 </span>
-                <span className="absolute inset-x-0 bottom-0 p-5 text-white">
-                  <span className="display-th block text-2xl">{label}</span>
-                  <span className="mt-1 block text-[13px] text-white/80">{note}</span>
-                  <span className="mt-3 flex flex-wrap gap-1.5">
+                <span className="absolute inset-x-0 bottom-0 p-3.5 text-white sm:p-5">
+                  <span className="display-th block text-[19px] leading-tight sm:text-2xl">{label}</span>
+                  <span className="mt-1 block truncate text-[12px] text-white/75 sm:text-[13px]">{note}</span>
+                  <span className="mt-3 hidden flex-wrap gap-1.5 sm:flex">
                     {L.chips[id as Id].slice(0, 2).map((c) => (
                       <span key={c} className="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] ring-1 ring-white/25">
                         {c}
                       </span>
                     ))}
                   </span>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-[14px] font-semibold">
-                    {L.cta}
-                    {count > 0 && <span className="text-white/70">· {count}</span>}
-                    <ArrowRight size={15} />
+                  <span className="mt-2.5 flex items-center justify-between text-[13px] font-semibold sm:mt-4 sm:text-[14px]">
+                    <span>
+                      {L.cta}
+                      {count > 0 && <span className="font-medium text-white/70"> · {count}</span>}
+                    </span>
+                    <span className="grid h-7 w-7 place-items-center rounded-full bg-white text-ink">
+                      <ArrowRight size={14} />
+                    </span>
                   </span>
                 </span>
               </Link>

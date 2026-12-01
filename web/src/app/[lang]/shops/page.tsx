@@ -2,9 +2,9 @@ import { notFound } from "next/navigation";
 import { Store, MessageCircle } from "lucide-react";
 import { getDict, isLocale } from "@/i18n/dict";
 import { getPlants, getShops } from "@/lib/db";
-import { CATEGORIES, MARKET } from "@/data/market";
+import { MARKET } from "@/data/market";
 import { pageMeta } from "@/lib/seo";
-import { PageHead } from "@/components/PageHead";
+import { ShopsHero } from "@/components/ShopsHero";
 import { ShopDirectory } from "@/components/ShopDirectory";
 import { Button, Container, EmptyState } from "@/components/ui";
 
@@ -23,18 +23,20 @@ export default async function ShopsPage({ params }: PageProps<"/[lang]/shops">) 
   const counts = Object.fromEntries(shops.map((s) => [s.id, getPlants().filter((p) => p.shopId === s.id).length]));
   return (
     <>
-      <PageHead title={d.shops.title} sub={d.shops.sub} crumbs={[{ href: `/${lang}`, label: d.common.breadcrumbHome }, { label: d.shops.title }]} />
-      <Container>
-        {shops.length === 0 ? (
-          <EmptyState title={d.shops.emptyTitle} body={d.shops.emptyBody} icon={<Store size={40} />}>
-            <Button href={MARKET.lineUrl} external variant="accent">
-              <MessageCircle size={18} /> {d.shops.register}
-            </Button>
-          </EmptyState>
-        ) : (
-          <ShopDirectory lang={lang} shops={shops} counts={counts} categories={CATEGORIES} />
-        )}
-      </Container>
+      <ShopsHero lang={lang} shops={shops} />
+      <section id="directory" className="scroll-mt-24 border-t border-ink/8 pt-10 pb-16 sm:pt-12 sm:pb-24">
+        <Container>
+          {shops.length === 0 ? (
+            <EmptyState title={d.shops.emptyTitle} body={d.shops.emptyBody} icon={<Store size={40} />}>
+              <Button href={MARKET.lineUrl} external variant="accent">
+                <MessageCircle size={18} /> {d.shops.register}
+              </Button>
+            </EmptyState>
+          ) : (
+            <ShopDirectory lang={lang} shops={shops} counts={counts} />
+          )}
+        </Container>
+      </section>
     </>
   );
 }
